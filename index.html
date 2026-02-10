@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Camera</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: black;
+      overflow: hidden;
+    }
+
+    .wrap {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    img {
+      transform: rotate(90deg);
+      width: 100vh;
+      height: 100vw;
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <img src="http://192.168.1.249/video3.mjpg">
+  </div>
+</body>
+</html>
